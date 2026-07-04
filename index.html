@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator</title>
+    <link rel="icon ." type="image/x-icon"  href="calculator.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="calculator">
+        <div class="screen">
+           <div class="history-line" id="history-line">&nbsp;</div>
+           <div class="currentNumber" id="current-number">0</div>
+        </div>
+
+        <!--BUTTONS -->
+        <div class="button-grid">
+
+             <!--Row 1-->
+            <button class="clear" id="btn-c" onclick="ClearPressed()">C</button>
+            <button class="delete" id="btn-d" onclick="deletePressed()">⌫</button>
+            <button class="percent" id="btn-p" onclick="percentPressed()">%</button>
+            <button class="operator" id="btn-div" onclick="operatorPressed('/')">/</button>
+
+            <!--Row 2-->
+            <button class="number" onclick="numberPressed('7')">7</button>
+            <button class="number" onclick="numberPressed('8')">8</button>
+            <button class="number" onclick="numberPressed('9')">9</button>
+            <button class="operator" id="btn-mul" onclick="operatorPressed('*')">*</button>
+
+            <!--Row 3-->
+            <button class="number" onclick="numberPressed('4')">4</button>
+            <button class="number" onclick="numberPressed('5')">5</button>
+            <button class="number" onclick="numberPressed('6')">6</button>
+            <button class="operator" id="btn-minus" onclick="operatorPressed('-')">-</button>
+
+            <!--Row 4-->
+            <button class="number" onclick="numberPressed('1')">1</button>
+            <button class="number" onclick="numberPressed('2')">2</button>
+            <button class="number" onclick="numberPressed('3')">3</button>
+            <button class="operator" id="btn-add" onclick="operatorPressed('+')">+</button>
+
+            <!--Row 5 -->
+             <button class="btn-zero" onclick="numberPressed('0')">0</button>
+             <button class="number" onclick="numberPressed('.')">.</button>
+            <button class="btn-equals" id="btn-eq" onclick="equalsPressed()">=</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
